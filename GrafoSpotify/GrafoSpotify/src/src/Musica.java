@@ -6,16 +6,20 @@ public class Musica {
     private String nome;
     private String artista;
     private String genero;
+    private int popularidade;
 
     private double danceability;
     private double energy;
     private double valence;
 
-    private int popularidade;
-
-    public Musica(int id, String nome, String artista, String genero,
-                   double danceability, double energy,
-                   double valence, int popularidade) {
+    public Musica(int id,
+                  String nome,
+                  String artista,
+                  String genero,
+                  double danceability,
+                  double energy,
+                  double valence,
+                  int popularidade) {
 
         this.id = id;
         this.nome = nome;
@@ -61,6 +65,7 @@ public class Musica {
 
     @Override
     public String toString() {
+
         return nome + " - " + artista;
     }
 }

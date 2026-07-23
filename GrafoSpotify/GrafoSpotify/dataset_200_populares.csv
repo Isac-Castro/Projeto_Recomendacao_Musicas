@@ -1,0 +1,201 @@
+artists,track_name,popularity,danceability,energy,valence,track_genre
+Sam Smith;Kim Petras,Unholy (feat. Kim Petras),100,0.714,0.472,0.238,dance
+Bizarrap;Quevedo,"Quevedo: Bzrp Music Sessions, Vol. 52",99,0.621,0.782,0.55,hip-hop
+David Guetta;Bebe Rexha,I'm Good (Blue),98,0.561,0.965,0.304,dance
+Manuel Turizo,La Bachata,98,0.835,0.679,0.85,latin
+Bad Bunny,Tití Me Preguntó,97,0.65,0.715,0.187,latin
+Bad Bunny;Chencho Corleone,Me Porto Bonito,97,0.911,0.712,0.425,latin
+OneRepublic,I Ain't Worried,96,0.704,0.797,0.825,piano
+Bad Bunny,Efecto,96,0.801,0.475,0.234,latin
+Bad Bunny;Bomba Estéreo,Ojitos Lindos,95,0.647,0.686,0.268,latin
+Bad Bunny,Moscow Mule,94,0.804,0.674,0.292,latin
+Bad Bunny,Neverita,93,0.876,0.498,0.428,latin
+Tom Odell,Another Love,93,0.445,0.537,0.131,chill
+Beyoncé,CUFF IT,93,0.78,0.689,0.642,dance
+The Neighbourhood,Sweater Weather,93,0.612,0.807,0.398,alt-rock
+Rema;Selena Gomez,Calm Down (with Selena Gomez),92,0.801,0.806,0.802,pop
+Arctic Monkeys,I Wanna Be Yours,92,0.464,0.417,0.479,garage
+Nicki Minaj,Super Freaky Girl,92,0.95,0.891,0.912,dance
+Charlie Puth;Jung Kook;BTS,Left and Right (Feat. Jung Kook of BTS),92,0.881,0.592,0.719,dance
+Rauw Alejandro;Lyanno;Brray,LOKERA,91,0.834,0.828,0.58,latin
+Drake;21 Savage,Jimmy Cooks (feat. 21 Savage),91,0.529,0.673,0.366,hip-hop
+Luar La L,Caile,91,0.704,0.756,0.461,latin
+Bad Bunny;Jhayco,Tarot,91,0.795,0.684,0.419,latin
+Doja Cat,Vegas (From the Original Motion Picture Soundtrack ELVIS),90,0.801,0.601,0.74,dance
+Shakira;Rauw Alejandro,Te Felicito,90,0.695,0.636,0.575,latin
+Bad Bunny;Tony Dize,La Corriente,90,0.663,0.786,0.579,latino
+James Hype;Miggy Dela Rosa,Ferrari,90,0.847,0.69,0.692,dance
+Kate Bush,Running Up That Hill (A Deal With God),90,0.629,0.547,0.197,piano
+The Weeknd;Daft Punk,Starboy,90,0.679,0.587,0.486,pop
+Ruth B.,Dandelions,90,0.609,0.692,0.454,pop
+Beach Weather,"Sex, Drugs, Etc.",90,0.572,0.839,0.465,rock
+Stephen Sanchez,Until I Found You,90,0.539,0.508,0.227,pop
+The Weeknd;Gesaffelstein,I Was Never There,90,0.323,0.737,0.155,pop
+Lil Nas X,STAR WALKIN' (League of Legends Worlds Anthem),90,0.637,0.715,0.308,hip-hop
+Bad Bunny;Rauw Alejandro,Party,90,0.829,0.799,0.471,latino
+The Kid LAROI;Justin Bieber,STAY (with Justin Bieber),89,0.591,0.764,0.478,hip-hop
+Armani White,BILLIE EILISH.,89,0.9,0.509,0.765,hip-hop
+The Walters,I Love You So,89,0.575,0.648,0.466,indie
+Future;Drake;Tems,WAIT FOR U (feat. Drake & Tems),89,0.463,0.642,0.339,hip-hop
+Rels B,cómo dormiste?,89,0.627,0.429,0.565,latino
+Billie Eilish;Khalid,lovely (with Khalid),89,0.351,0.296,0.12,pop
+Mora;Feid,LA INOCENTE,89,0.757,0.789,0.464,latino
+Lizzo,About Damn Time,89,0.836,0.743,0.722,hip-hop
+The Weeknd,Call Out My Name,89,0.461,0.593,0.175,pop
+Coolio;L.V.,Gangsta's Paradise,89,0.647,0.514,0.386,funk
+Calvin Harris;Dua Lipa,One Kiss (with Dua Lipa),89,0.791,0.862,0.592,dance
+Ghost,Mary On A Cross,88,0.466,0.9,0.561,hard-rock
+The Weeknd,Die For You,88,0.582,0.525,0.51,pop
+Pritam;Arijit Singh;Amitabh Bhattacharya,"Kesariya (From ""Brahmastra"")",88,0.577,0.574,0.436,indian
+Olivia Rodrigo,traitor,88,0.38,0.339,0.0849,pop
+Taylor Swift,Don’t Blame Me,88,0.615,0.534,0.193,pop
+IVE,After LIKE,88,0.68,0.922,0.799,k-pop
+J. Cole,No Role Modelz,88,0.69,0.521,0.494,hip-hop
+Omar Apollo,Evergreen (You Didn’t Deserve Me At All),88,0.697,0.336,0.31,soul
+Pablo Pesadilla;Polimá Westcoast;Nickoog Clk;Fran C,BABY OTAKU,88,0.835,0.747,0.432,latino
+One Direction,Night Changes,88,0.672,0.52,0.37,pop
+Arctic Monkeys,Do I Wanna Know?,88,0.548,0.532,0.405,garage
+Arctic Monkeys,505,88,0.526,0.866,0.248,garage
+Arctic Monkeys,Why'd You Only Call Me When You're High?,88,0.691,0.631,0.8,garage
+Chris Jedi;Anuel AA;Chencho Corleone;Ñengo Flow,La Llevo Al Cielo (Ft. Ñengo Flow),88,0.795,0.845,0.769,latino
+Imanbek;BYOR,Belly Dancer,87,0.845,0.797,0.422,dance
+Eminem,The Real Slim Shady,87,0.949,0.661,0.76,hip-hop
+XXXTENTACION,Revenge,87,0.746,0.251,0.18,emo
+Lil Nas X,THATS WHAT I WANT,87,0.737,0.846,0.546,hip-hop
+Yung Gravy,Betty (Get Money),87,0.723,0.772,0.58,hip-hop
+Bad Bunny,Yonaguni,87,0.644,0.648,0.44,latino
+Conan Gray,Heather,87,0.357,0.425,0.27,pop
+Olivia Rodrigo,deja vu,87,0.442,0.612,0.178,pop
+The Neighbourhood,Daddy Issues,87,0.588,0.521,0.337,alt-rock
+Bruno Mars,Locked out of Heaven,87,0.726,0.698,0.867,dance
+Bad Bunny,Un Coco,87,0.839,0.69,0.744,latino
+Bad Bunny,Un Ratito,87,0.787,0.546,0.222,latino
+Tainy;Bad Bunny;Julieta Venegas,Lo Siento BB:/ (with Bad Bunny & Julieta Venegas),87,0.639,0.703,0.138,latino
+Tears For Fears,Everybody Wants To Rule The World,87,0.645,0.795,0.535,synth-pop
+Bad Bunny,Dos Mil 16,87,0.817,0.67,0.495,latino
+benny blanco;BTS;Snoop Dogg,Bad Decisions (with BTS & Snoop Dogg),87,0.762,0.861,0.955,dance
+Camila Cabello;Ed Sheeran,Bam Bam (feat. Ed Sheeran),87,0.756,0.697,0.956,dance
+Morgan Wallen,You Proof,86,0.731,0.85,0.644,country
+Shawn Mendes,There's Nothing Holdin' Me Back,86,0.866,0.813,0.969,dance
+Avicii,The Nights,86,0.527,0.835,0.654,dance
+Justin Bieber;Daniel Caesar;Giveon,Peaches (feat. Daniel Caesar & Giveon),86,0.677,0.696,0.464,pop
+Måneskin,Beggin',86,0.714,0.8,0.589,indie-pop
+Olivia Rodrigo,happier,86,0.395,0.443,0.338,pop
+Farruko,Pepas,86,0.762,0.766,0.442,latin
+GAYLE,abcdefu,86,0.695,0.54,0.415,alternative
+Ed Sheeran,Shape of You,86,0.825,0.652,0.931,pop
+TWICE,Talk that Talk,86,0.772,0.907,0.783,k-pop
+Lil Nas X;Jack Harlow,INDUSTRY BABY (feat. Jack Harlow),86,0.736,0.704,0.894,hip-hop
+Bad Bunny;Buscabulla,Andrea,86,0.797,0.616,0.451,latino
+Eminem;Nate Dogg,Till I Collapse,86,0.548,0.847,0.1,hip-hop
+Imagine Dragons;JID;Arcane;League of Legends,Enemy (with JID) - from the series Arcane League of Legends,86,0.728,0.783,0.555,rock
+Surf Curse,Freaks,86,0.345,0.941,0.407,indie-pop
+Taylor Swift,august,86,0.532,0.623,0.403,pop
+The Neighbourhood,Softcore,86,0.575,0.568,0.37,alt-rock
+MEDUZA;James Carter;Elley Duhé;FAST BOY,Bad Memories (feat. Elley Duhé & FAST BOY),85,0.607,0.767,0.662,edm
+Kate Bush,Running Up That Hill (A Deal With God) - 2018 Remaster,85,0.625,0.533,0.139,piano
+Måneskin,THE LONELIEST,85,0.519,0.595,0.237,indie-pop
+Marshmello;Jonas Brothers,Leave Before You Love Me (with Jonas Brothers),85,0.721,0.738,0.637,dance
+Bad Bunny;The Marías,Otro Atardecer,85,0.777,0.595,0.546,latino
+Alesso;Zara Larsson,Words (feat. Zara Larsson),85,0.739,0.586,0.444,edm
+Piso 21;Manuel Turizo,Los Cachos,85,0.774,0.73,0.421,latino
+Linkin Park,In the End,85,0.556,0.864,0.4,alternative
+Dua Lipa;DaBaby,Levitating (feat. DaBaby),85,0.702,0.825,0.915,dance
+AC/DC,Highway to Hell,85,0.574,0.913,0.423,hard-rock
+James Arthur,Say You Won't Let Go,85,0.358,0.557,0.494,pop
+Rauw Alejandro;Baby Rasta,PUNTO 40,85,0.873,0.826,0.201,latino
+Mora;Jhayco,MEMORIAS,85,0.771,0.707,0.317,latino
+Ariana Grande,positions,85,0.737,0.802,0.682,dance
+AC/DC,Back In Black,85,0.31,0.7,0.763,hard-rock
+White Noise Baby Sleep;White Noise for Babies,Clean White Noise - Loopable with no fade,85,0.0,0.00342,0.0,sleep
+Keane,Somewhere Only We Know,85,0.448,0.665,0.304,piano
+XXXTENTACION,Everybody Dies In Their Nightmares,85,0.734,0.57,0.689,emo
+Panic! At The Disco,House of Memories,85,0.506,0.817,0.506,rock
+BTS,Yet To Come,85,0.559,0.885,0.683,k-pop
+Gesaffelstein;The Weeknd,Lost in the Fire (feat. The Weeknd),85,0.658,0.671,0.166,club
+Becky G;KAROL G,MAMIII,85,0.843,0.7,0.899,reggae
+BLACKPINK,Pink Venom,85,0.794,0.719,0.69,k-pop
+IVE,LOVE DIVE,85,0.703,0.709,0.538,k-pop
+Bad Bunny,Me Fui de Vacaciones,85,0.714,0.645,0.434,latino
+Fujii Kaze,Shinunoga E-Wa,85,0.6,0.76,0.519,j-pop
+Billie Eilish,Bored,85,0.614,0.318,0.112,electro
+Frank Ocean,Pink + White,85,0.545,0.545,0.549,soul
+Adele,Easy On Me,85,0.604,0.366,0.13,british
+Eminem;Dido,Stan,85,0.78,0.768,0.507,hip-hop
+Bad Bunny,Yo No Soy Celoso,85,0.872,0.588,0.93,latino
+Coldplay,Hymn for the Weekend,85,0.491,0.693,0.412,pop
+Twenty One Pilots,Stressed Out,85,0.734,0.637,0.648,rock
+Eagles,Hotel California - 2013 Remaster,84,0.579,0.508,0.609,country
+Zion & Lennox,Yo Voy (feat. Daddy Yankee),84,0.808,0.697,0.554,latin
+The White Stripes,Seven Nation Army,84,0.743,0.446,0.278,alt-rock
+Dr. Dre;Snoop Dogg,Still D.R.E.,84,0.816,0.775,0.527,funk
+Cigarettes After Sex,Apocalypse,84,0.37,0.467,0.182,ambient
+Foo Fighters,Everlong,84,0.413,0.881,0.364,alt-rock
+Shakira;Wyclef Jean,Hips Don't Lie (feat. Wyclef Jean),84,0.778,0.824,0.758,dance
+Luciano;Aitch;BIA,Bamba (feat. Aitch & BIA),84,0.798,0.806,0.82,german
+Guns N' Roses,Sweet Child O' Mine,84,0.454,0.91,0.629,hard-rock
+Elton John,I'm Still Standing,84,0.504,0.904,0.772,piano
+Ariana Grande,7 rings,84,0.778,0.317,0.327,dance
+Bailey Zimmerman,Rock and A Hard Place,84,0.582,0.568,0.394,country
+DJ Snake;Justin Bieber,Let Me Love You,84,0.649,0.716,0.163,dance
+Doja Cat,Need to Know,84,0.664,0.609,0.194,dance
+Drake,God's Plan,84,0.754,0.449,0.357,hip-hop
+Alok;Ella Eyre;Kenny Dope;Never Dull,Deep Down (feat. Never Dull),84,0.687,0.818,0.886,electro
+Justin Bieber,Love Yourself,84,0.609,0.378,0.515,pop
+Tiësto;Charli XCX,Hot In It,84,0.748,0.841,0.717,edm
+Kendrick Lamar,HUMBLE.,84,0.908,0.621,0.421,hip-hop
+Gorillaz,Feel Good Inc.,84,0.818,0.705,0.772,alternative
+Travis Scott,goosebumps,84,0.841,0.728,0.43,hip-hop
+Bad Bunny;Daddy Yankee,La Santa,84,0.744,0.868,0.586,latino
+Bruno Mars;Anderson .Paak;Silk Sonic,Leave The Door Open,84,0.586,0.616,0.719,dance
+Bad Bunny,Enséñame a Bailar,84,0.81,0.789,0.77,latino
+Doja Cat;The Weeknd,You Right,84,0.828,0.621,0.436,dance
+Shawn Mendes,Treat You Better,84,0.444,0.819,0.747,dance
+XXXTENTACION,Jocelyn Flores,84,0.872,0.391,0.437,emo
+Bad Bunny,Aguacero,84,0.861,0.645,0.668,latino
+Yot Club,YKWIM?,84,0.372,0.537,0.228,indie-pop
+BTS,Run BTS,84,0.724,0.818,0.696,k-pop
+Bruno Mars,That's What I Like,83,0.853,0.56,0.86,dance
+Bad Bunny;Ozuna;Farruko;Arcangel;Ñengo Flow;DJ Luian;Mambo Kingz,Diles,83,0.813,0.56,0.287,latino
+BTS,Butter,83,0.759,0.459,0.695,k-pop
+Hozier,Take Me To Church,83,0.566,0.664,0.437,singer-songwriter
+Bad Bunny,A Tu Merced,83,0.86,0.791,0.887,latino
+Capital Cities,Safe And Sound,83,0.655,0.819,0.766,rock
+Bad Bunny,Agosto,83,0.849,0.584,0.724,latino
+Bad Bunny,El Apagón,83,0.629,0.698,0.599,latino
+LE SSERAFIM,FEARLESS,83,0.863,0.62,0.432,k-pop
+XXXTENTACION,SAD!,83,0.74,0.613,0.473,emo
+Elton John;Dua Lipa;PNAU,Cold Heart - PNAU Remix,83,0.795,0.8,0.934,rock
+Paulo Londra;Duki,Party en el Barrio (feat. Duki),83,0.527,0.665,0.546,latino
+Lord Huron,The Night We Met,83,0.544,0.369,0.102,folk
+OneRepublic,Counting Stars,83,0.664,0.705,0.477,piano
+The Neighbourhood,You Get Me So High,83,0.551,0.881,0.387,alt-rock
+Mora;Bad Bunny;Sech,Volando - Remix,83,0.659,0.688,0.632,latino
+Aventura;Bad Bunny,Volví,83,0.725,0.86,0.791,latino
+Rauw Alejandro;Chencho Corleone,Desesperados,83,0.869,0.694,0.511,latino
+Wisin & Yandel;ROSALÍA,Besos Moja2,83,0.736,0.727,0.644,latino
+Kendrick Lamar,N95,83,0.79,0.67,0.408,hip-hop
+Bad Bunny;Jhayco,DÁKITI,83,0.731,0.573,0.145,latin
+XXXTENTACION;Trippie Redd,Fuck Love (feat. Trippie Redd),83,0.797,0.533,0.329,emo
+Mark Ronson;Bruno Mars,Uptown Funk (feat. Bruno Mars),83,0.856,0.609,0.928,dance
+Kenshi Yonezu,KICK BACK,83,0.577,0.941,0.292,anime
+Swedish House Mafia;The Weeknd,Moth To A Flame (with The Weeknd),83,0.553,0.659,0.105,dance
+Jax Jones;MNEK,Where Did You Go? (feat. MNEK),83,0.763,0.782,0.502,edm
+MGMT,Little Dark Age,83,0.705,0.712,0.62,alt-rock
+Doja Cat,Streets,83,0.749,0.463,0.189,dance
+Sean Paul;Dua Lipa,No Lie,83,0.742,0.882,0.463,dance
+Charlie Puth,Attention,83,0.775,0.613,0.797,dance
+Journey,Don't Stop Believin',83,0.5,0.748,0.514,hard-rock
+Future,Mask Off,83,0.833,0.434,0.281,hip-hop
+Lil Nas X,MONTERO (Call Me By Your Name),83,0.593,0.503,0.71,hip-hop
+Måneskin,SUPERMODEL,83,0.636,0.876,0.799,indie-pop
+TV Girl,Lovers Rock,83,0.559,0.871,0.572,indie-pop
+Mitski,Washing Machine Heart,83,0.613,0.822,0.567,indie-pop
+Ariana Grande;Justin Bieber,Stuck with U (with Justin Bieber),83,0.597,0.45,0.537,dance
+Burna Boy;Ed Sheeran,For My Hand (feat. Ed Sheeran),83,0.87,0.479,0.717,dance
+System Of A Down,Chop Suey!,83,0.417,0.934,0.287,alternative
+Marshmello;Bastille,Happier,83,0.687,0.792,0.671,dance
+Labrinth,Formula,83,0.574,0.664,0.226,indie-pop
+AP Dhillon,Summer High,83,0.86,0.541,0.952,hip-hop
+Linkin Park,Numb,83,0.496,0.863,0.243,alternative
+Sam Smith,Too Good At Goodbyes,83,0.681,0.372,0.476,dance
