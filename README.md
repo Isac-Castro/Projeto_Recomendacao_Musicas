@@ -1,0 +1,1 @@
+Sistema de recomendação de músicas desenvolvido com Teoria dos Grafos utilizando um dataset do Spotify. O projeto representa músicas como vértices e suas similaridades como arestas ponderadas, permitindo recomendar faixas relacionadas com base em características musicais e sonoras através de algoritmos de grafos.
